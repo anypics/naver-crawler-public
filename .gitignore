@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+*.bak
+.DS_Store
+
+# 운영 중 생기는 상태 — 코드가 아니다
+.omc/
+.gstack/

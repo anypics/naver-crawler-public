@@ -1,0 +1,15 @@
+{
+  "name": "claude-browser-crawler-skill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CDP 기반 실제 사용자 크롬 세션 바인딩 크롤러 스킬 (Claude Code)",
+  "main": "crawler.js",
+  "type": "commonjs",
+  "scripts": {
+    "doctor": "node crawler.js doctor"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0",
+    "xlsx": "^0.18.5"
+  }
+}
